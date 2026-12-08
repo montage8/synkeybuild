@@ -1,0 +1,9 @@
+{
+  "source_branch": "agent/safety-summary-identity",
+  "source_sha": "4652f8c2040c620cf975491e013d4fafcc5d05a7",
+  "build_outcome": "success",
+  "run_id": 47955444811,
+  "run_attempt": 1,
+  "run_url": "https://github.com/montage8/synkeybuild/actions/runs/47955444811",
+  "generated_at": "2026-12-08T00:42:04Z"
+}
