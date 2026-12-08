@@ -1,9 +1,9 @@
 {
   "source_branch": "agent/external-gps-mode",
-  "source_sha": "a63876369ff1e505e3dfe1a404b64eb12b046f06",
+  "source_sha": "bbd7fe3135b8dd12a2f4e329422c8c0ca2e46130",
   "build_outcome": "success",
-  "run_id": 47957242827,
+  "run_id": 47957822239,
   "run_attempt": 1,
-  "run_url": "https://github.com/montage8/synkeybuild/actions/runs/47957242827",
-  "generated_at": "2026-12-08T00:52:53Z"
+  "run_url": "https://github.com/montage8/synkeybuild/actions/runs/47957822239",
+  "generated_at": "2026-12-08T00:56:41Z"
 }
