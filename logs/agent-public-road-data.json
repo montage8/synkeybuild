@@ -1,0 +1,9 @@
+{
+  "source_branch": "agent/public-road-data",
+  "source_sha": "c32212149b539a3b3cb952dfa8b5279692c63a10",
+  "build_outcome": "success",
+  "run_id": 48887166210,
+  "run_attempt": 1,
+  "run_url": "https://github.com/montage8/synkeybuild/actions/runs/48887166210",
+  "generated_at": "2026-12-11T22:18:49Z"
+}
