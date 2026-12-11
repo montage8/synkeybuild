@@ -1,0 +1,9 @@
+{
+  "source_branch": "agent/external-gps-indoor-fix",
+  "source_sha": "98ba4faab4b2f9d5067e8373309b4b2faf8de442",
+  "build_outcome": "success",
+  "run_id": 48763750342,
+  "run_attempt": 1,
+  "run_url": "https://github.com/montage8/synkeybuild/actions/runs/48763750342",
+  "generated_at": "2026-12-11T10:30:11Z"
+}
