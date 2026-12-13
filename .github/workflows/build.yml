@@ -99,7 +99,21 @@ jobs:
           KAKAO_NATIVE_APP_KEY: ${{ secrets.KAKAO_NATIVE_APP_KEY }}
         run: |
           set -o pipefail
-          ./gradlew assembleDebug --stacktrace --no-daemon 2>&1 | tee /tmp/gradle-build.log
+          : > /tmp/gradle-build.log
+          for attempt in 1 2 3; do
+            echo "Gradle build attempt $attempt/3" | tee -a /tmp/gradle-build.log
+            if ./gradlew assembleDebug --stacktrace --no-daemon 2>&1 | tee /tmp/gradle-attempt.log | tee -a /tmp/gradle-build.log; then
+              exit 0
+            fi
+            # Retry only the observed Maven Central HTTP 429; code and other failures fail immediately.
+            if [ "$attempt" -ge 3 ] || ! grep -q 'repo.maven.apache.org' /tmp/gradle-attempt.log || ! grep -q 'Received status code 429' /tmp/gradle-attempt.log; then
+              exit 1
+            fi
+            delay=$((attempt * 30))
+            echo "Maven Central rate limit: retrying after ${delay}s" | tee -a /tmp/gradle-build.log
+            sleep "$delay"
+          done
+          exit 1
 
       - name: Print APK signature
         if: always()
